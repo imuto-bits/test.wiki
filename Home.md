@@ -9,4 +9,4 @@ Welcome to the test wiki!
 - [https://www.ncbi.nlm.nih.gov/pubmed/26261033](https://www.ncbi.nlm.nih.gov/pubmed/26261033)
 - 毒性がみられたため開発中止
 
-<a href="http://www.bits.cc/" target="_blank">bits</a>
+<a href="http://www.bits.cc/" target="_blank" rel="noopener">bits</a>
